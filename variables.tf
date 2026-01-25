@@ -1,9 +1,9 @@
 variable "region" {
-  type    = string
-  default = "eu-central-1"
+  type = string
+
 }
 
 variable "bucket_name" {
-  type    = string
-  default = "sondos-ec1-task-bucket"
+  type = string
+
 }
